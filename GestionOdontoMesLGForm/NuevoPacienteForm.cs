@@ -9,7 +9,8 @@ using System.Text;
 using System.Text.RegularExpressions;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-using System.Text.Json;
+using System.Data;
+using System.Data.SqlClient;
 
 namespace GestionOdontoMesLGForm
 {
@@ -204,7 +205,7 @@ namespace GestionOdontoMesLGForm
                     HistorialMedico = txtHistorialMed.Text.Trim(),  // <-- ESTA LÍNEA
                     FechaRegistro = DateTime.Now
                 };
-                parentForm.AgregarPaciente(nuevoPaciente);
+                GuardarPacienteDB(cedula, fechaNac, txtNombrePaciente.Text.Trim(), txtTelefonoPaciente.Text.Trim(), email, txtHistorialMed.Text.Trim());
             }
             else
             {
@@ -331,6 +332,27 @@ namespace GestionOdontoMesLGForm
                 txtBuscarAlergia_TextChanged(txtBuscarAlergia, EventArgs.Empty);
 
                 MessageBox.Show("Alergía(s) eliminada(s) correctamente.");
+            }
+        }
+
+        private void GuardarPacienteDB(string cedula, DateTime fecha, string nombre, string telefono, string correo, string condicion)
+        {
+            string conexion = "Server=YADER;Database=OdontologiaDB;Trusted_Connection=True;";
+
+            using (SqlConnection con = new SqlConnection(conexion))
+            {
+                SqlCommand cmd = new SqlCommand("sp_InsertarPaciente", con);
+                cmd.CommandType = CommandType.StoredProcedure;
+
+                cmd.Parameters.AddWithValue("@Cedula", cedula);
+                cmd.Parameters.AddWithValue("@FechaNacimiento", fecha);
+                cmd.Parameters.AddWithValue("@Nombre", nombre);
+                cmd.Parameters.AddWithValue("@Telefono", telefono);
+                cmd.Parameters.AddWithValue("@Correo", correo);
+                cmd.Parameters.AddWithValue("@Condicion", condicion);
+
+                con.Open();
+                cmd.ExecuteNonQuery();
             }
         }
     }

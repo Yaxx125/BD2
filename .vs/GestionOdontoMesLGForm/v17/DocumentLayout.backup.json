@@ -3,24 +3,28 @@
   "WorkspaceRootPath": "C:\\Users\\Usuario\\Downloads\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{5C5E8E2B-48F5-4901-A819-04BD45731144}|GestionOdontoMesLGForm\\GestionOdontomedLGForm.csproj|c:\\users\\usuario\\downloads\\gestionodontomeslgform\\gestionodontomeslgform\\gestionodontomeslgform\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5C5E8E2B-48F5-4901-A819-04BD45731144}|GestionOdontoMesLGForm\\GestionOdontomedLGForm.csproj|solutionrelative:gestionodontomeslgform\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5C5E8E2B-48F5-4901-A819-04BD45731144}|GestionOdontoMesLGForm\\GestionOdontomedLGForm.csproj|C:\\Users\\Usuario\\Downloads\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\gestionodontomeslgform\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5C5E8E2B-48F5-4901-A819-04BD45731144}|GestionOdontoMesLGForm\\GestionOdontomedLGForm.csproj|solutionrelative:gestionodontomeslgform\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{5C5E8E2B-48F5-4901-A819-04BD45731144}|GestionOdontoMesLGForm\\GestionOdontomedLGForm.csproj|C:\\Users\\Usuario\\Downloads\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\gestionodontomeslgform\\nuevopacienteform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C5E8E2B-48F5-4901-A819-04BD45731144}|GestionOdontoMesLGForm\\GestionOdontomedLGForm.csproj|solutionrelative:gestionodontomeslgform\\nuevopacienteform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5C5E8E2B-48F5-4901-A819-04BD45731144}|GestionOdontoMesLGForm\\GestionOdontomedLGForm.csproj|C:\\Users\\Usuario\\Downloads\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\gestionodontomeslgform\\nuevopacienteform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{5C5E8E2B-48F5-4901-A819-04BD45731144}|GestionOdontoMesLGForm\\GestionOdontomedLGForm.csproj|solutionrelative:gestionodontomeslgform\\nuevopacienteform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5C5E8E2B-48F5-4901-A819-04BD45731144}|GestionOdontoMesLGForm\\GestionOdontomedLGForm.csproj|C:\\Users\\Usuario\\Downloads\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\gestionodontomeslgform\\nuevoodontologoform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{5C5E8E2B-48F5-4901-A819-04BD45731144}|GestionOdontoMesLGForm\\GestionOdontomedLGForm.csproj|solutionrelative:gestionodontomeslgform\\nuevoodontologoform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{5C5E8E2B-48F5-4901-A819-04BD45731144}|GestionOdontoMesLGForm\\GestionOdontomedLGForm.csproj|c:\\users\\usuario\\downloads\\gestionodontomeslgform\\gestionodontomeslgform\\gestionodontomeslgform\\datosglobales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C5E8E2B-48F5-4901-A819-04BD45731144}|GestionOdontoMesLGForm\\GestionOdontomedLGForm.csproj|solutionrelative:gestionodontomeslgform\\datosglobales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5C5E8E2B-48F5-4901-A819-04BD45731144}|GestionOdontoMesLGForm\\GestionOdontomedLGForm.csproj|C:\\Users\\Usuario\\Downloads\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\gestionodontomeslgform\\nuevacitaform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{5C5E8E2B-48F5-4901-A819-04BD45731144}|GestionOdontoMesLGForm\\GestionOdontomedLGForm.csproj|solutionrelative:gestionodontomeslgform\\nuevacitaform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C5E8E2B-48F5-4901-A819-04BD45731144}|GestionOdontoMesLGForm\\GestionOdontomedLGForm.csproj|c:\\users\\usuario\\downloads\\gestionodontomeslgform\\gestionodontomeslgform\\gestionodontomeslgform\\nuevacitaform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C5E8E2B-48F5-4901-A819-04BD45731144}|GestionOdontoMesLGForm\\GestionOdontomedLGForm.csproj|solutionrelative:gestionodontomeslgform\\nuevacitaform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C5E8E2B-48F5-4901-A819-04BD45731144}|GestionOdontoMesLGForm\\GestionOdontomedLGForm.csproj|c:\\users\\usuario\\downloads\\gestionodontomeslgform\\gestionodontomeslgform\\gestionodontomeslgform\\nuevacitaform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C5E8E2B-48F5-4901-A819-04BD45731144}|GestionOdontoMesLGForm\\GestionOdontomedLGForm.csproj|solutionrelative:gestionodontomeslgform\\nuevacitaform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5C5E8E2B-48F5-4901-A819-04BD45731144}|GestionOdontoMesLGForm\\GestionOdontomedLGForm.csproj|C:\\Users\\Usuario\\Downloads\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\gestionodontomeslgform\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
@@ -31,10 +35,6 @@
       "RelativeMoniker": "D:0:0:{5C5E8E2B-48F5-4901-A819-04BD45731144}|GestionOdontoMesLGForm\\GestionOdontomedLGForm.csproj|solutionrelative:gestionodontomeslgform\\formprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5C5E8E2B-48F5-4901-A819-04BD45731144}|GestionOdontoMesLGForm\\GestionOdontomedLGForm.csproj|C:\\Users\\Usuario\\Downloads\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\gestionodontomeslgform\\cita.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5C5E8E2B-48F5-4901-A819-04BD45731144}|GestionOdontoMesLGForm\\GestionOdontomedLGForm.csproj|solutionrelative:gestionodontomeslgform\\cita.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{5C5E8E2B-48F5-4901-A819-04BD45731144}|GestionOdontoMesLGForm\\GestionOdontomedLGForm.csproj|C:\\Users\\Usuario\\Downloads\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\gestionodontomeslgform\\formprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5C5E8E2B-48F5-4901-A819-04BD45731144}|GestionOdontoMesLGForm\\GestionOdontomedLGForm.csproj|solutionrelative:gestionodontomeslgform\\formprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -43,16 +43,28 @@
       "RelativeMoniker": "D:0:0:{5C5E8E2B-48F5-4901-A819-04BD45731144}|GestionOdontoMesLGForm\\GestionOdontomedLGForm.csproj|solutionrelative:gestionodontomeslgform\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{5C5E8E2B-48F5-4901-A819-04BD45731144}|GestionOdontoMesLGForm\\GestionOdontomedLGForm.csproj|C:\\Users\\Usuario\\Downloads\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\gestionodontomeslgform\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C5E8E2B-48F5-4901-A819-04BD45731144}|GestionOdontoMesLGForm\\GestionOdontomedLGForm.csproj|solutionrelative:gestionodontomeslgform\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C5E8E2B-48F5-4901-A819-04BD45731144}|GestionOdontoMesLGForm\\GestionOdontomedLGForm.csproj|C:\\Users\\Usuario\\Downloads\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\gestionodontomeslgform\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C5E8E2B-48F5-4901-A819-04BD45731144}|GestionOdontoMesLGForm\\GestionOdontomedLGForm.csproj|solutionrelative:gestionodontomeslgform\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C5E8E2B-48F5-4901-A819-04BD45731144}|GestionOdontoMesLGForm\\GestionOdontomedLGForm.csproj|C:\\Users\\Usuario\\Downloads\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\gestionodontomeslgform\\nuevoodontologoform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5C5E8E2B-48F5-4901-A819-04BD45731144}|GestionOdontoMesLGForm\\GestionOdontomedLGForm.csproj|solutionrelative:gestionodontomeslgform\\nuevoodontologoform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5C5E8E2B-48F5-4901-A819-04BD45731144}|GestionOdontoMesLGForm\\GestionOdontomedLGForm.csproj|C:\\Users\\Usuario\\Downloads\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\gestionodontomeslgform\\cita.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5C5E8E2B-48F5-4901-A819-04BD45731144}|GestionOdontoMesLGForm\\GestionOdontomedLGForm.csproj|solutionrelative:gestionodontomeslgform\\cita.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{5C5E8E2B-48F5-4901-A819-04BD45731144}|GestionOdontoMesLGForm\\GestionOdontomedLGForm.csproj|C:\\Users\\Usuario\\Downloads\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\gestionodontomeslgform\\pacientesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5C5E8E2B-48F5-4901-A819-04BD45731144}|GestionOdontoMesLGForm\\GestionOdontomedLGForm.csproj|solutionrelative:gestionodontomeslgform\\pacientesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5C5E8E2B-48F5-4901-A819-04BD45731144}|GestionOdontoMesLGForm\\GestionOdontomedLGForm.csproj|C:\\Users\\Usuario\\Downloads\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\gestionodontomeslgform\\pacientesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{5C5E8E2B-48F5-4901-A819-04BD45731144}|GestionOdontoMesLGForm\\GestionOdontomedLGForm.csproj|solutionrelative:gestionodontomeslgform\\pacientesform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5C5E8E2B-48F5-4901-A819-04BD45731144}|GestionOdontoMesLGForm\\GestionOdontomedLGForm.csproj|C:\\Users\\Usuario\\Downloads\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\gestionodontomeslgform\\nuevopacienteform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5C5E8E2B-48F5-4901-A819-04BD45731144}|GestionOdontoMesLGForm\\GestionOdontomedLGForm.csproj|solutionrelative:gestionodontomeslgform\\nuevopacienteform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5C5E8E2B-48F5-4901-A819-04BD45731144}|GestionOdontoMesLGForm\\GestionOdontomedLGForm.csproj|C:\\Users\\Usuario\\Downloads\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\gestionodontomeslgform\\nuevoodontologoform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -66,7 +78,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 10,
+          "SelectedChildIndex": 25,
           "Children": [
             {
               "$type": "Bookmark",
@@ -101,6 +113,57 @@
               "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
             },
             {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "NuevaCitaForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\NuevaCitaForm.Designer.cs",
+              "RelativeDocumentMoniker": "GestionOdontoMesLGForm\\NuevaCitaForm.Designer.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\NuevaCitaForm.Designer.cs",
+              "RelativeToolTip": "GestionOdontoMesLGForm\\NuevaCitaForm.Designer.cs",
+              "ViewState": "AgIAANEAAAAAAAAAAAAlwOIAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T13:42:08.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DatosGlobales.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\DatosGlobales.cs",
+              "RelativeDocumentMoniker": "GestionOdontoMesLGForm\\DatosGlobales.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\DatosGlobales.cs*",
+              "RelativeToolTip": "GestionOdontoMesLGForm\\DatosGlobales.cs*",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T13:33:28.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "NuevaCitaForm.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\NuevaCitaForm.cs",
+              "RelativeDocumentMoniker": "GestionOdontoMesLGForm\\NuevaCitaForm.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\NuevaCitaForm.cs*",
+              "RelativeToolTip": "GestionOdontoMesLGForm\\NuevaCitaForm.cs*",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAAAK8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T13:05:36.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NuevaCitaForm.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\NuevaCitaForm.cs",
+              "RelativeDocumentMoniker": "GestionOdontoMesLGForm\\NuevaCitaForm.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\NuevaCitaForm.cs [Dise\u00F1o]*",
+              "RelativeToolTip": "GestionOdontoMesLGForm\\NuevaCitaForm.cs [Dise\u00F1o]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T04:06:44.079Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
               "$type": "Bookmark",
               "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
             },
@@ -110,7 +173,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 10,
               "Title": "Usuario.cs",
               "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\Usuario.cs",
               "RelativeDocumentMoniker": "GestionOdontoMesLGForm\\Usuario.cs",
@@ -118,12 +181,11 @@
               "RelativeToolTip": "GestionOdontoMesLGForm\\Usuario.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-11T04:16:23.087Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-11T04:16:23.087Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 11,
               "Title": "LoginForm.cs",
               "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\LoginForm.cs",
               "RelativeDocumentMoniker": "GestionOdontoMesLGForm\\LoginForm.cs",
@@ -131,22 +193,24 @@
               "RelativeToolTip": "GestionOdontoMesLGForm\\LoginForm.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-11T04:15:26.232Z"
+              "WhenOpened": "2026-03-11T04:15:26.232Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "NuevoPacienteForm.cs [Dise\u00F1o]",
               "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\NuevoPacienteForm.cs",
               "RelativeDocumentMoniker": "GestionOdontoMesLGForm\\NuevoPacienteForm.cs",
-              "ToolTip": "C:\\Users\\Usuario\\Downloads\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\NuevoPacienteForm.cs [Dise\u00F1o]",
-              "RelativeToolTip": "GestionOdontoMesLGForm\\NuevoPacienteForm.cs [Dise\u00F1o]",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\NuevoPacienteForm.cs [Dise\u00F1o]*",
+              "RelativeToolTip": "GestionOdontoMesLGForm\\NuevoPacienteForm.cs [Dise\u00F1o]*",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-16T23:07:55.511Z"
+              "WhenOpened": "2025-11-16T23:07:55.511Z",
+              "EditorCaption": " [Dise\u00F1o]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 12,
               "Title": "NuevoOdontologoForm.cs [Dise\u00F1o]",
               "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\NuevoOdontologoForm.cs",
               "RelativeDocumentMoniker": "GestionOdontoMesLGForm\\NuevoOdontologoForm.cs",
@@ -157,40 +221,31 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "NuevaCitaForm.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\NuevaCitaForm.cs",
-              "RelativeDocumentMoniker": "GestionOdontoMesLGForm\\NuevaCitaForm.cs",
-              "ToolTip": "C:\\Users\\Usuario\\Downloads\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\NuevaCitaForm.cs [Dise\u00F1o]",
-              "RelativeToolTip": "GestionOdontoMesLGForm\\NuevaCitaForm.cs [Dise\u00F1o]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-11T04:06:44.079Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "LoginForm.cs [Dise\u00F1o]",
               "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\LoginForm.cs",
               "RelativeDocumentMoniker": "GestionOdontoMesLGForm\\LoginForm.cs",
               "ToolTip": "C:\\Users\\Usuario\\Downloads\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\LoginForm.cs [Dise\u00F1o]",
               "RelativeToolTip": "GestionOdontoMesLGForm\\LoginForm.cs [Dise\u00F1o]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-11T04:06:38.321Z"
+              "WhenOpened": "2026-03-11T04:06:38.321Z",
+              "EditorCaption": " [Dise\u00F1o]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "FormPrincipal.cs [Dise\u00F1o]",
               "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\FormPrincipal.cs",
               "RelativeDocumentMoniker": "GestionOdontoMesLGForm\\FormPrincipal.cs",
               "ToolTip": "C:\\Users\\Usuario\\Downloads\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\FormPrincipal.cs [Dise\u00F1o]",
               "RelativeToolTip": "GestionOdontoMesLGForm\\FormPrincipal.cs [Dise\u00F1o]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-11T04:06:31.676Z"
+              "WhenOpened": "2026-03-11T04:06:31.676Z",
+              "EditorCaption": " [Dise\u00F1o]"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 13,
               "Title": "Cita.cs",
               "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\Cita.cs",
               "RelativeDocumentMoniker": "GestionOdontoMesLGForm\\Cita.cs",
@@ -208,9 +263,10 @@
               "RelativeDocumentMoniker": "GestionOdontoMesLGForm\\FormPrincipal.cs",
               "ToolTip": "C:\\Users\\Usuario\\Downloads\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\FormPrincipal.cs",
               "RelativeToolTip": "GestionOdontoMesLGForm\\FormPrincipal.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAQwAsAAAAbAAAAAAAAAA==",
+              "ViewState": "AgIAACMAAAAAAAAAAAAgwAsAAAAbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-11T04:03:04.284Z"
+              "WhenOpened": "2026-03-11T04:03:04.284Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -220,13 +276,13 @@
               "RelativeDocumentMoniker": "GestionOdontoMesLGForm\\App.config",
               "ToolTip": "C:\\Users\\Usuario\\Downloads\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\App.config",
               "RelativeToolTip": "GestionOdontoMesLGForm\\App.config",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAABKAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
               "WhenOpened": "2026-03-11T03:59:34.348Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 14,
               "Title": "PacientesForm.cs",
               "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\PacientesForm.cs",
               "RelativeDocumentMoniker": "GestionOdontoMesLGForm\\PacientesForm.cs",
@@ -238,7 +294,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 15,
               "Title": "PacientesForm.cs [Dise\u00F1o]",
               "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\PacientesForm.cs",
               "RelativeDocumentMoniker": "GestionOdontoMesLGForm\\PacientesForm.cs",
@@ -249,19 +305,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 0,
               "Title": "NuevoPacienteForm.cs",
               "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\NuevoPacienteForm.cs",
               "RelativeDocumentMoniker": "GestionOdontoMesLGForm\\NuevoPacienteForm.cs",
-              "ToolTip": "C:\\Users\\Usuario\\Downloads\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\NuevoPacienteForm.cs",
-              "RelativeToolTip": "GestionOdontoMesLGForm\\NuevoPacienteForm.cs",
-              "ViewState": "AgIAADYBAAAAAAAAAAAAAE0BAAANAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\NuevoPacienteForm.cs*",
+              "RelativeToolTip": "GestionOdontoMesLGForm\\NuevoPacienteForm.cs*",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAwwGwAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-16T23:25:28.484Z"
+              "WhenOpened": "2025-11-16T23:25:28.484Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 16,
               "Title": "NuevoOdontologoForm.cs",
               "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\GestionOdontoMesLGForm\\NuevoOdontologoForm.cs",
               "RelativeDocumentMoniker": "GestionOdontoMesLGForm\\NuevoOdontologoForm.cs",

@@ -10,6 +10,7 @@ using System.Text;
 using System.Text.Json;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using System.Data.SqlClient;
 
 namespace GestionOdontoMesLGForm
 {
@@ -23,6 +24,26 @@ namespace GestionOdontoMesLGForm
             usuarioActual = usuario;
 
             AplicarPermisosPorRol();
+        }
+        private string conexion = "Server=YADER;Database=OdontologiaDB;Trusted_Connection=True;";
+
+        public void InsertarPacienteDB(Paciente p)
+        {
+            using (SqlConnection con = new SqlConnection(conexion))
+            {
+                SqlCommand cmd = new SqlCommand("sp_InsertarPaciente", con);
+                cmd.CommandType = CommandType.StoredProcedure;
+
+                cmd.Parameters.AddWithValue("@Cedula", p.Cedula);
+                cmd.Parameters.AddWithValue("@FechaNacimiento", p.FechaNacimiento);
+                cmd.Parameters.AddWithValue("@Nombre", p.Nombre);
+                cmd.Parameters.AddWithValue("@Telefono", p.Telefono);
+                cmd.Parameters.AddWithValue("@Correo", p.CorreoElectronico);
+                cmd.Parameters.AddWithValue("@Condicion", p.HistorialMedico);
+
+                con.Open();
+                cmd.ExecuteNonQuery();
+            }
         }
         private void AplicarPermisosPorRol()
         {
@@ -75,7 +96,7 @@ namespace GestionOdontoMesLGForm
 
         private void PacientesForm_Load(object sender, EventArgs e)
         {
-            InicializarDatos();
+            CargarPacientesDesdeDB();
             CargarEspecialidades();
             CargarServicios();
             CargarEspecialidadesEnCheckedList();
@@ -356,10 +377,41 @@ namespace GestionOdontoMesLGForm
             }
 
         }
-       
+
         public void AgregarPaciente(Paciente paciente)
         {
-            listaPacientes.Add(paciente);
+            InsertarPacienteDB(paciente);
+            CargarPacientesDesdeDB();
+        }
+
+        public void CargarPacientesDesdeDB()
+        {
+            listaPacientes.Clear();
+
+            using (SqlConnection con = new SqlConnection(conexion))
+            {
+                SqlCommand cmd = new SqlCommand("SELECT * FROM Paciente", con);
+                con.Open();
+
+                SqlDataReader dr = cmd.ExecuteReader();
+
+                while (dr.Read())
+                {
+                    Paciente p = new Paciente
+                    {
+                        IDPaciente = Convert.ToInt32(dr["IDPaciente"]),
+                        Cedula = dr["Cedula"].ToString(),
+                        Nombre = dr["Nombre"].ToString(),
+                        Telefono = dr["Telefono"].ToString(),
+                        CorreoElectronico = dr["Correo"].ToString(),
+                        FechaNacimiento = Convert.ToDateTime(dr["FechaNacimiento"]),
+                        HistorialMedico = dr["Condicion"].ToString()
+                    };
+
+                    listaPacientes.Add(p);
+                }
+            }
+
             RefrescarPacientes();
         }
 

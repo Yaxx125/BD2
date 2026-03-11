@@ -1,0 +1,10 @@
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\GestionOdontoMesLGForm.exe.config
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\GestionOdontoMesLGForm.exe
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\GestionOdontoMesLGForm.pdb
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\obj\Debug\GestionOdontoMesLGForm.csproj.AssemblyReference.cache
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\obj\Debug\GestionOdontoMesLGForm.FormPrincipal.resources
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\obj\Debug\GestionOdontoMesLGForm.Properties.Resources.resources
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\obj\Debug\GestionOdontoMesLGForm.csproj.GenerateResource.cache
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\obj\Debug\GestionOdontoMesLGForm.csproj.CoreCompileInputs.cache
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\obj\Debug\GestionOdontoMesLGForm.exe
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\obj\Debug\GestionOdontoMesLGForm.pdb

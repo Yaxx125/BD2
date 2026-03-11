@@ -1,0 +1,78 @@
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\GestionOdontoMesLGForm.exe.config
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\GestionOdontoMesLGForm.exe
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\GestionOdontoMesLGForm.pdb
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\obj\Debug\GestionOdontomedLGForm.csproj.AssemblyReference.cache
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\obj\Debug\GestionOdontoMesLGForm.exe.config
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\obj\Debug\GestionOdontoMesLGForm.FormPrincipal.resources
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\obj\Debug\GestionOdontoMesLGForm.PacientesForm.resources
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\obj\Debug\GestionOdontoMesLGForm.Properties.Resources.resources
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\obj\Debug\GestionOdontomedLGForm.csproj.GenerateResource.cache
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\obj\Debug\GestionOdontomedLGForm.csproj.CoreCompileInputs.cache
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\obj\Debug\GestionOdontoMesLGForm.exe
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\obj\Debug\GestionOdontoMesLGForm.pdb
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\obj\Debug\GestionOdontoMesLGForm.NuevoPacienteForm.resources
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\System.Buffers.dll
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\System.IO.Pipelines.dll
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\System.Memory.dll
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\System.Text.Json.dll
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\System.Buffers.xml
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\System.IO.Pipelines.xml
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\System.Memory.xml
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\System.Text.Json.xml
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\obj\Debug\GestionO.02E00DFD.Up2Date
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\obj\Debug\GestionOdontoMesLGForm.NuevoOdontologoForm.resources
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\GestionOdontoMesLGForm.exe.manifest
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\GestionOdontoMesLGForm.application
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\obj\Debug\GestionOdontoMesLGForm.exe.manifest
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\obj\Debug\GestionOdontoMesLGForm.application
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\obj\Debug\GestionOdontoMesLGForm.NuevaCitaForm.resources
+C:\Users\geova\OneDrive\Escritorio\C# Project 2025\GestionOdontoMesLGForm\GestionOdontoMesLGForm\obj\Debug\GestionOdontoMesLGForm.LoginForm.resources
+C:\Users\Usuario\Downloads\GestionOdontoMesLGForm\GestionOdontoMesLGForm\GestionOdontoMesLGForm\obj\Debug\GestionOdontomedLGForm.csproj.AssemblyReference.cache
+C:\Users\Usuario\Downloads\GestionOdontoMesLGForm\GestionOdontoMesLGForm\GestionOdontoMesLGForm\obj\Debug\GestionOdontoMesLGForm.exe.config
+C:\Users\Usuario\Downloads\GestionOdontoMesLGForm\GestionOdontoMesLGForm\GestionOdontoMesLGForm\obj\Debug\GestionOdontoMesLGForm.exe
+C:\Users\Usuario\Downloads\GestionOdontoMesLGForm\GestionOdontoMesLGForm\GestionOdontoMesLGForm\obj\Debug\GestionOdontoMesLGForm.pdb
+C:\Users\Usuario\Downloads\GestionOdontoMesLGForm\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\GestionOdontoMesLGForm.exe.config
+C:\Users\Usuario\Downloads\GestionOdontoMesLGForm\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\GestionOdontoMesLGForm.exe.manifest
+C:\Users\Usuario\Downloads\GestionOdontoMesLGForm\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\GestionOdontoMesLGForm.application
+C:\Users\Usuario\Downloads\GestionOdontoMesLGForm\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\GestionOdontoMesLGForm.exe
+C:\Users\Usuario\Downloads\GestionOdontoMesLGForm\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\GestionOdontoMesLGForm.pdb
+C:\Users\Usuario\Downloads\GestionOdontoMesLGForm\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Usuario\Downloads\GestionOdontoMesLGForm\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\System.Buffers.dll
+C:\Users\Usuario\Downloads\GestionOdontoMesLGForm\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\System.IO.Pipelines.dll
+C:\Users\Usuario\Downloads\GestionOdontoMesLGForm\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\System.Memory.dll
+C:\Users\Usuario\Downloads\GestionOdontoMesLGForm\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Usuario\Downloads\GestionOdontoMesLGForm\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Usuario\Downloads\GestionOdontoMesLGForm\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\Usuario\Downloads\GestionOdontoMesLGForm\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\System.Text.Json.dll
+C:\Users\Usuario\Downloads\GestionOdontoMesLGForm\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Usuario\Downloads\GestionOdontoMesLGForm\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Usuario\Downloads\GestionOdontoMesLGForm\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\System.Buffers.xml
+C:\Users\Usuario\Downloads\GestionOdontoMesLGForm\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\System.IO.Pipelines.xml
+C:\Users\Usuario\Downloads\GestionOdontoMesLGForm\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\System.Memory.xml
+C:\Users\Usuario\Downloads\GestionOdontoMesLGForm\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Usuario\Downloads\GestionOdontoMesLGForm\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Usuario\Downloads\GestionOdontoMesLGForm\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\Usuario\Downloads\GestionOdontoMesLGForm\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\System.Text.Json.xml
+C:\Users\Usuario\Downloads\GestionOdontoMesLGForm\GestionOdontoMesLGForm\GestionOdontoMesLGForm\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Usuario\Downloads\GestionOdontoMesLGForm\GestionOdontoMesLGForm\GestionOdontoMesLGForm\obj\Debug\GestionOdontoMesLGForm.FormPrincipal.resources
+C:\Users\Usuario\Downloads\GestionOdontoMesLGForm\GestionOdontoMesLGForm\GestionOdontoMesLGForm\obj\Debug\GestionOdontoMesLGForm.LoginForm.resources
+C:\Users\Usuario\Downloads\GestionOdontoMesLGForm\GestionOdontoMesLGForm\GestionOdontoMesLGForm\obj\Debug\GestionOdontoMesLGForm.NuevaCitaForm.resources
+C:\Users\Usuario\Downloads\GestionOdontoMesLGForm\GestionOdontoMesLGForm\GestionOdontoMesLGForm\obj\Debug\GestionOdontoMesLGForm.NuevoOdontologoForm.resources
+C:\Users\Usuario\Downloads\GestionOdontoMesLGForm\GestionOdontoMesLGForm\GestionOdontoMesLGForm\obj\Debug\GestionOdontoMesLGForm.NuevoPacienteForm.resources
+C:\Users\Usuario\Downloads\GestionOdontoMesLGForm\GestionOdontoMesLGForm\GestionOdontoMesLGForm\obj\Debug\GestionOdontoMesLGForm.PacientesForm.resources
+C:\Users\Usuario\Downloads\GestionOdontoMesLGForm\GestionOdontoMesLGForm\GestionOdontoMesLGForm\obj\Debug\GestionOdontoMesLGForm.Properties.Resources.resources
+C:\Users\Usuario\Downloads\GestionOdontoMesLGForm\GestionOdontoMesLGForm\GestionOdontoMesLGForm\obj\Debug\GestionOdontomedLGForm.csproj.GenerateResource.cache
+C:\Users\Usuario\Downloads\GestionOdontoMesLGForm\GestionOdontoMesLGForm\GestionOdontoMesLGForm\obj\Debug\GestionOdontomedLGForm.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Downloads\GestionOdontoMesLGForm\GestionOdontoMesLGForm\GestionOdontoMesLGForm\obj\Debug\GestionOdontoMesLGForm.exe.manifest
+C:\Users\Usuario\Downloads\GestionOdontoMesLGForm\GestionOdontoMesLGForm\GestionOdontoMesLGForm\obj\Debug\GestionOdontoMesLGForm.application
+C:\Users\Usuario\Downloads\GestionOdontoMesLGForm\GestionOdontoMesLGForm\GestionOdontoMesLGForm\obj\Debug\GestionO.02E00DFD.Up2Date
